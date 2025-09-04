@@ -1,0 +1,42 @@
+=== School Retrofit Energy Model Summary (Local TZ: America/Los_Angeles) ===
+Total Floor Area: 2930 m²  (31538 ft²)
+
+Baseline: Elec=562,452 kWh, Gas=90,741 kWh, Total=653,192 kWh, Cost=$69,972
+  EUI: 70.7 kBtu/ft²·yr (223 kWh/m²·yr)
+  CO₂: 270.3 metric tons/yr
+
+Lighting Upgrade: Elec=528,035 kWh, Gas=93,604 kWh, Total=621,638 kWh, Cost=$65,920
+  Savings: 31,554 kWh (4.8%), $4,052/yr; Simple Payback: 12.3 yrs
+  End-Use kWh: Heat_elec=0, Heat_gas=93604, Cool=117041, Light=373700, Equip=24708, Fans=12585
+  PV=0 kWh, Battery: chg=0 kWh, dis=0 kWh
+  CO₂=255.4 t/yr (Δ=+14.9 t/yr)
+
+HVAC Upgrade: Elec=539,872 kWh, Gas=0 kWh, Total=539,872 kWh, Cost=$64,785
+  Savings: 113,320 kWh (17.3%), $5,187/yr; Simple Payback: 38.6 yrs
+  End-Use kWh: Heat_elec=22685, Heat_gas=0, Cool=90231, Light=399702, Equip=24708, Fans=2546
+  PV=0 kWh, Battery: chg=0 kWh, dis=0 kWh
+  CO₂=242.9 t/yr (Δ=+27.4 t/yr)
+
+Envelope Upgrade: Elec=558,690 kWh, Gas=69,434 kWh, Total=628,124 kWh, Cost=$68,939
+  Savings: 25,069 kWh (3.8%), $1,033/yr; Simple Payback: 145.2 yrs
+  End-Use kWh: Heat_elec=0, Heat_gas=69434, Cool=121694, Light=399702, Equip=24708, Fans=12585
+  PV=0 kWh, Battery: chg=0 kWh, dis=0 kWh
+  CO₂=264.6 t/yr (Δ=+5.7 t/yr)
+
+Infiltration Reduction: Elec=536,034 kWh, Gas=64,705 kWh, Total=600,739 kWh, Cost=$66,091
+  Savings: 52,453 kWh (8.0%), $3,881/yr; Simple Payback: 6.4 yrs
+  End-Use kWh: Heat_elec=0, Heat_gas=64705, Cool=99038, Light=399702, Equip=24708, Fans=12585
+  PV=0 kWh, Battery: chg=0 kWh, dis=0 kWh
+  CO₂=253.5 t/yr (Δ=+16.8 t/yr)
+
+All Combined: Elec=472,757 kWh, Gas=0 kWh, Total=472,757 kWh, Cost=$56,731
+  Savings: 180,436 kWh (27.6%), $13,241/yr; Simple Payback: 32.1 yrs
+  End-Use kWh: Heat_elec=11274, Heat_gas=0, Cool=61571, Light=373700, Equip=24708, Fans=1504
+  PV=0 kWh, Battery: chg=0 kWh, dis=0 kWh
+  CO₂=212.7 t/yr (Δ=+57.6 t/yr)
+
+All + PV+Storage: Elec=446,661 kWh, Gas=0 kWh, Total=446,661 kWh, Cost=$53,599
+  Savings: 206,531 kWh (31.6%), $16,372/yr; Simple Payback: 23.2 yrs
+  End-Use kWh: Heat_elec=11274, Heat_gas=0, Cool=61571, Light=373700, Equip=24708, Fans=1504
+  PV=40560 kWh, Battery: chg=190 kWh, dis=0 kWh
+  CO₂=201.0 t/yr (Δ=+69.3 t/yr)
